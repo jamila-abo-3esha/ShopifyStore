@@ -1,0 +1,633 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopify | Category</title>
+    <link rel="icon" href="images/logo/logo.png">
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/bootstrap.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css" />
+</head>
+
+<body>
+    <header>
+        <!-- START TOP-HEADER SECTION -->
+        <div class="top-header d-flex align-items-center py-1">
+            <div class="container">
+                <div class="row">
+
+                    <div class="col-6 col-md-4">
+                        <a href="\">
+                            <img src="images/logo/logoblack.png" alt="logo" width="60">
+                        </a>
+                    </div>
+
+                    <div class="col-6 col-md-4 d-flex align-items-center">
+                        <input class="form-control" type="text" placeholder="اكتب اسم المنتج للبحث عنه">
+                    </div>
+
+                    <div
+                        class="col-6 col-md-4 left-header d-flex align-items-center d-none d-lg-flex justify-content-end">
+                        <a href="#shopping-cart" data-bs-toggle="offcanvas" role="button" aria-controls="shopping-cart">
+                            <span>السلة</span>
+                            <i class="fa-solid fa-cart-shopping"></i>
+                        </a>
+                        <a href="">
+                            <span>المفضلة</span>
+                            <i class="fa-solid fa-heart"></i>
+                        </a>
+                        <a href="#login" data-bs-toggle="offcanvas" role="button" aria-controls="login">
+                            <span>تسجيل الدخول</span>
+                            <i class="fa-solid fa-user"></i>
+                        </a>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+        <!-- END TOP-HEADER SECTION -->
+
+        <!-- START BOTTOM-HEADER SECTION -->
+        <div class="bottom-header">
+
+            <nav class="navbar navbar-expand-lg bg-body-tertiary">
+
+                <div class="container">
+
+                    <button class="navbar-toggler menu-icon" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                        aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+
+                    <div>
+                        <button class="navbar-toggler menu-icon" type="button" data-bs-toggle="offcanvas"
+                            data-bs-target="#shopping-cart">
+                            <i class="fa-solid fa-cart-shopping"></i>
+                        </button>
+                        <button class="navbar-toggler menu-icon" type="button" data-bs-toggle="offcanvas"
+                            data-bs-target="#login">
+                            <i class="fa-solid fa-user"></i>
+                        </button>
+                    </div>
+
+                    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                            <li class="nav-item">
+                                <a class="nav-link active" aria-current="page" href="index.html">الرئيسية</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="category.html">الاجهزة الالكترونية</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="category.html">الملابس النسائية</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="category.html">الملابس الرجالية</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="category.html">الاكسسوارات</a>
+                            </li>
+                        </ul>
+
+                    </div>
+
+                </div>
+            </nav>
+        </div>
+        <!-- END BOTTOM-HEADER SECTION -->
+    </header>
+
+    <!-- START BUNNER -->
+    <section class="bunner">
+        <h1 class="category-title">قسم الساعات</h1>
+    </section>
+    <!-- END BUNNER -->
+
+    <div class="container mt-5 category-products">
+
+        <button class="navbar-toggler menu-icon d-sm-none btn-filter" type="button" data-bs-toggle="offcanvas"
+            data-bs-target="#filter">
+            <i class="fa-solid fa-filter"></i>
+        </button>
+
+        <div class="row">
+            <div class="col-md-3 d-none d-md-block">
+                <div class="filter-section sticky-lg-top">
+                    <h4 class="filter-title">فلترة بالبحث</h4>
+                    <input type="text" class="form-control mt-3" placeholder="اكتب اسم المنتج للبحث عنه">
+                    <select name="" id="" class="form-select mt-3">
+                        <option value="">رجالية</option>
+                        <option value="">نسائية</option>
+                        <option value="">للأطفال</option>
+                        <option value="">يونيسكس</option>
+                    </select>
+                    <hr class="mt-3">
+                    <h4 class="filter-title">فلترة بالتصنيف</h4>
+                    <div class="filter-radio d-flex flex-column gap-1 mt-3">
+                        <div>
+                            <input type="radio" class="form-check-input" name="category">
+                            <label for="" class="form-label">ستانلس ستيل</label>
+                        </div>
+                        <div>
+                            <input type="radio" class="form-check-input" name="category">
+                            <label for="" class="form-label">جلد</label>
+                        </div>
+                        <div>
+                            <input type="radio" class="form-check-input" name="category">
+                            <label for="" class="form-label">سيليكون</label>
+                        </div>
+                        <div>
+                            <input type="radio" class="form-check-input" name="category">
+                            <label for="" class="form-label">قماش</label>
+                        </div>
+                        <div>
+                            <input type="radio" class="form-check-input" name="category">
+                            <label for="" class="form-label">تيتانيوم</label>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-9">
+                <div class="row row-cols-2 row-cols-md-3 mt-2">
+
+                    <div class="col product mb-3">
+                        <div class="card overflow-hidden">
+                            <div class="quick-icons">
+                                <a href="#quick-product" data-bs-toggle="modal"><i
+                                        class="fa-solid fa-magnifying-glass"></i></a>
+                                <a href=""><i class="fa-regular fa-heart"></i></a>
+                                <a href=""><i class="fa-solid fa-code-compare"></i></a>
+                            </div>
+                            <img src="images/swiper/market-watch-5.jpg" alt="product photo">
+                            <div class="product-info">
+                                <h3>Classic Watch</h3>
+                                <p>تصميم فاخر أنيق يناسب الإطلالات الراقية</p>
+                                <div class="stars">
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-regular fa-star"></i>
+                                </div>
+                                <div class="price">
+                                    <span>السعر 500$</span>
+                                    <span>$1000</span>
+                                </div>
+                                <button class="btn product-btn">إضافة إلى السلة</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col product mb-3">
+                        <div class="card overflow-hidden">
+                            <div class="quick-icons">
+                                <a href="#quick-product" data-bs-toggle="modal"><i
+                                        class="fa-solid fa-magnifying-glass"></i></a>
+                                <a href=""><i class="fa-regular fa-heart"></i></a>
+                                <a href=""><i class="fa-solid fa-code-compare"></i></a>
+                            </div>
+                            <img src="images/products/watches/market-watch-3.jpg" alt="product photo">
+                            <div class="product-info">
+                                <h3>Elegant Watch</h3>
+                                <p>خفيف - مقاوم للماء – مناسب للمناسبات</p>
+                                <div class="stars">
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-regular fa-star"></i>
+                                    <i class="fa-regular fa-star"></i>
+                                </div>
+                                <div class="price">
+                                    <span>السعر 200$</span>
+                                    <span>250$</span>
+                                </div>
+                                <button class="btn product-btn">إضافة إلى السلة</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col product mb-3">
+                        <div class="card overflow-hidden">
+                            <div class="quick-icons">
+                                <a href="#quick-product" data-bs-toggle="modal"><i
+                                        class="fa-solid fa-magnifying-glass"></i></a>
+                                <a href=""><i class="fa-regular fa-heart"></i></a>
+                                <a href=""><i class="fa-solid fa-code-compare"></i></a>
+                            </div>
+                            <img src="images/products/watches/market-watch-10-1.jpg" alt="product photo">
+                            <div class="product-info">
+                                <h3>Chic Women Watch</h3>
+                                <p>مريح على المعصم – مناسب لكل إطلالة</p>
+                                <div class="stars">
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-regular fa-star"></i>
+                                    <i class="fa-regular fa-star"></i>
+                                </div>
+                                <div class="price">
+                                    <span>السعر 150$</span>
+                                    <span>300$</span>
+                                </div>
+                                <button class="btn product-btn">إضافة إلى السلة</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col product mb-3">
+                            <div class="card overflow-hidden">
+                                <div class="quick-icons">
+                                    <a href="#quick-product" data-bs-toggle="modal"><i
+                                            class="fa-solid fa-magnifying-glass"></i></a>
+                                    <a href=""><i class="fa-regular fa-heart"></i></a>
+                                    <a href=""><i class="fa-solid fa-code-compare"></i></a>
+                                </div>
+                                <img src="images/tabs/watches/market-watch-1.jpg" alt="product photo">
+                                <div class="product-info">
+                                    <h3>Steel Mode</h3>
+                                    <p>ساعة قوية تناسب الإطلالة الرسمية الجريئة</p>
+                                    <div class="stars">
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                    </div>
+                                    <div class="price">
+                                        <span>السعر 400$</span>
+                                        <span>$500</span>
+                                    </div>
+                                    <button class="btn product-btn">إضافة إلى السلة</button>
+                                </div>
+                            </div>
+                    </div>
+
+                    <div class="col product mb-3">
+                            <div class="card overflow-hidden">
+                                <div class="quick-icons">
+                                    <a href="#quick-product" data-bs-toggle="modal"><i
+                                            class="fa-solid fa-magnifying-glass"></i></a>
+                                    <a href=""><i class="fa-regular fa-heart"></i></a>
+                                    <a href=""><i class="fa-solid fa-code-compare"></i></a>
+                                </div>
+                                <img src="images/tabs/watches/market-watch-4.jpg" alt="product photo">
+                                <div class="product-info">
+                                    <h3>Iron Touch</h3>
+                                    <p>متانة وأناقة بتفاصيل معدنية راقية</p>
+                                    <div class="stars">
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-regular fa-star"></i>
+                                    </div>
+                                    <div class="price">
+                                        <span>السعر 200$</span>
+                                        <span>$400</span>
+                                    </div>
+                                    <button class="btn product-btn">إضافة إلى السلة</button>
+                                </div>
+                            </div>
+                    </div>
+
+                    <div class="col product mb-3">
+                            <div class="card overflow-hidden">
+                                <div class="quick-icons">
+                                    <a href="#quick-product" data-bs-toggle="modal"><i
+                                            class="fa-solid fa-magnifying-glass"></i></a>
+                                    <a href=""><i class="fa-regular fa-heart"></i></a>
+                                    <a href=""><i class="fa-solid fa-code-compare"></i></a>
+                                </div>
+                                <img src="images/tabs/watches/market-watch-11 (1).jpg" alt="product photo">
+                                <div class="product-info">
+                                    <h3>Rose Charm</h3>
+                                    <p>ساعة ناعمة تضيف لمسة أنثوية فاخرة</p>
+                                    <div class="stars">
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-regular fa-star"></i>
+                                        <i class="fa-regular fa-star"></i>
+                                    </div>
+                                    <div class="price">
+                                        <span>السعر 200$</span>
+                                        <span>$300</span>
+                                    </div>
+                                    <button class="btn product-btn">إضافة إلى السلة</button>
+                                </div>
+                            </div>
+                    </div>
+
+                    <div class="col product mb-3">
+                            <div class="card overflow-hidden">
+                                <div class="quick-icons">
+                                    <a href="#quick-product" data-bs-toggle="modal"><i
+                                            class="fa-solid fa-magnifying-glass"></i></a>
+                                    <a href=""><i class="fa-regular fa-heart"></i></a>
+                                    <a href=""><i class="fa-solid fa-code-compare"></i></a>
+                                </div>
+                                <img src="images/tabs/watches/market-watch-2.jpg" alt="product photo">
+                                <div class="product-info">
+                                    <h3>Bold Time</h3>
+                                    <p>ساعة رجالية فخمة بتصميم كلاسيكي ثقيل</p>
+                                    <div class="stars">
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-regular fa-star"></i>
+                                    </div>
+                                    <div class="price">
+                                        <span>السعر 450$</span>
+                                        <span>$500</span>
+                                    </div>
+                                    <button class="btn product-btn">إضافة إلى السلة</button>
+                                </div>
+                            </div>
+                    </div>
+
+                    <div class="col product mb-3">
+                            <div class="card overflow-hidden">
+                                <div class="quick-icons">
+                                    <a href="#quick-product" data-bs-toggle="modal"><i
+                                            class="fa-solid fa-magnifying-glass"></i></a>
+                                    <a href=""><i class="fa-regular fa-heart"></i></a>
+                                    <a href=""><i class="fa-solid fa-code-compare"></i></a>
+                                </div>
+                                <img src="images/tabs/watches/market-watch-12.jpg" alt="product photo">
+                                <div class="product-info">
+                                    <h3>Glow Muse</h3>
+                                    <p> يبرز جمال معصمك بأسلوب راقٍ</p>
+                                    <div class="stars">
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-solid fa-star"></i>
+                                        <i class="fa-regular fa-star"></i>
+                                        <i class="fa-regular fa-star"></i>
+                                    </div>
+                                    <div class="price">
+                                        <span>السعر 100$</span>
+                                        <span>$200</span>
+                                    </div>
+                                    <button class="btn product-btn">إضافة إلى السلة</button>
+                                </div>
+                            </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- QUICK VIEW MODAL -->
+    <div class="modal fade" id="quick-product" aria-hidden="true" aria-labelledby="exampleModalToggleLabel"
+        tabindex="-1">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h1 class="modal-title fs-5" id="exampleModalToggleLabel">IPhone 14</h1>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="row row-cols-1 row-cols-lg-2">
+                        <div class="col">
+                            <img src="images/products/mobile/1.jpg" alt="iphone 14" class="img-fluid">
+                            <a href="product.html"><button class="btn pro-btn w-100 mb-2">انقر لكافة
+                                    التفاصيل</button></a>
+                        </div>
+                        <div class="col">
+                            <img src="images/brands/iphone-logo.png" alt="iphone logo" width="40%" class="mt-3">
+                            <h1 class="fs-5 my-3">آيفون 14 اللون البنفسجي</h1>
+                            <p>يجمع بين التصميم الأنيق والفخم مع لمسة لونية عصرية تلفت الانتباه وتضيف طابعاً مميزاً.
+                                يتميز بأداء قوي بفضل معالجه المتطور، وكاميرا محسنة تمنح صوراً وفيديوهات عالية الدقة حتى
+                                في الإضاءة المنخفضة.</p>
+                            <div class="rates">
+                                <span>تقييم المستخدمين:</span>
+                                <div class="stars d-inline-flex">
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-regular fa-star"></i>
+                                </div>
+                            </div>
+                            <div class="price my-3">
+                                <span>السعر 500$</span>
+                                <span>1000$</span>
+                            </div>
+                            <div class="d-flex gap-2 mb-2">
+                                <div class="btn-group">
+                                    <button type="button" class="btn btns-number">+</button>
+                                    <button type="button" class="btn btns-number">1</button>
+                                    <button type="button" class="btn btns-number">-</button>
+                                </div>
+                                <div class="d-flex gap-1 btn-add">
+                                    <button class="btn pro-btn">إضافة إلى السلة</button>
+                                    <button class="btn btn-buy">شراء الآن</button>
+                                </div>
+                            </div>
+                            <hr>
+                            <div class="iphone-mobiles my-3">
+                                <span>التصنيف: </span>
+                                <a href="">اجهزة الايفون</a>
+                            </div>
+                            <div class="share">
+                                <span>للمشاركة</span>
+                                <a href=""><i class="fa-brands fa-facebook"></i></a>
+                                <a href=""><i class="fa-brands fa-whatsapp"></i></a>
+                                <a href=""><i class="fa-brands fa-instagram"></i></a>
+                                <a href=""><i class="fa-brands fa-x-twitter"></i></a>
+                                <a href=""><i class="fa-brands fa-linkedin-in"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- FILTER -->
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="filter" aria-labelledby="offcanvasExampleLabel">
+        <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="cart">الفلترة</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body">
+            <div class="filter-section sticky-lg-top">
+                <h4 class="filter-title">فلترة بالبحث</h4>
+                <input type="text" class="form-control mt-3" placeholder="اكتب اسم المنتج للبحث عنه">
+                <select name="" id="" class="form-select mt-3">
+                    <option value="">الكترونية</option>
+                    <option value="">كلاسيكية</option>
+                    <option value="">عصرية</option>
+                </select>
+                <hr class="mt-3">
+                <h4 class="filter-title">فلترة بالتصنيف</h4>
+                <div class="filter-radio d-flex flex-column gap-1 mt-3">
+                    <div>
+                        <input type="radio" class="form-check-input" name="category">
+                        <label for="" class="form-label">الكترونية</label>
+                    </div>
+                    <div>
+                        <input type="radio" class="form-check-input" name="category">
+                        <label for="" class="form-label">كلاسيكية</label>
+                    </div>
+                    <div>
+                        <input type="radio" class="form-check-input" name="category">
+                        <label for="" class="form-label">عصرية</label>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- CART -->
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="shopping-cart" aria-labelledby="offcanvasExampleLabel">
+        <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="cart">سلة المشتريات</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body">
+            <div class="row row-cols-1 row-mini-cart">
+                <div class="col mini-cart d-flex justify-content-between align-items-center">
+                    <img src="images/products/mobile/1.jpg" alt="iphone 14" class="w-25">
+                    <h2 class="fs-5">IPhone 14</h2>
+                    <div class="btn-group">
+                        <button type="button" class="btn btns-number">+</button>
+                        <button type="button" class="btn btns-number">1</button>
+                        <button type="button" class="btn btns-number">-</button>
+                    </div>
+                </div>
+                <div class="col mini-cart d-flex justify-content-between align-items-center">
+                    <img src="images/products/watches/market-watch-3.jpg" alt="iphone 14" class="w-25">
+                    <h2 class="fs-5">Elegant Watch</h2>
+                    <div class="btn-group">
+                        <button type="button" class="btn btns-number">+</button>
+                        <button type="button" class="btn btns-number">1</button>
+                        <button type="button" class="btn btns-number">-</button>
+                    </div>
+                </div>
+                <div class="col mini-cart d-flex justify-content-between align-items-center">
+                    <img src="images/products/women/4.jpg" alt="iphone 14" class="w-25">
+                    <h2 class="fs-5">Trendy Girls</h2>
+                    <div class="btn-group">
+                        <button type="button" class="btn btns-number">+</button>
+                        <button type="button" class="btn btns-number">1</button>
+                        <button type="button" class="btn btns-number">-</button>
+                    </div>
+                </div>
+            </div>
+            <div>
+                <p class="alert alert-secondary my-3 text-center p-3">مجموع تكلفة المنتجات: 250$</p>
+                <a href="cart.html"><button class="btn pro-btn w-100 my-2">عرض السلة</button></a>
+                <a href="checkout.html"><button class="btn btn-buy w-100">اتمام الطلب</button></a>
+            </div>
+        </div>
+    </div>
+
+    <!-- LOGIN -->
+    <div class="offcanvas offcanvas-start" tabindex="-1" id="login" aria-labelledby="offcanvasExampleLabel">
+        <div class="offcanvas-header">
+            <h5 class="offcanvas-title" id="login">تسجيل الدخول</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+        </div>
+        <div class="offcanvas-body">
+            <div class="mini-login">
+                <form>
+                    <div class="mb-3">
+                        <label for="Email" class="form-label">اسم المستخدم أو البريد الالكتروني</label>
+                        <input type="email" class="form-control" id="Email" aria-describedby="emailHelp">
+                    </div>
+                    <div class="mb-3">
+                        <label for="Password" class="form-label">كلمة المرور</label>
+                        <input type="password" class="form-control" id="Password">
+                    </div>
+                    <div class="mb-3 form-check">
+                        <input type="checkbox" class="form-check-input" id="Check1">
+                        <label class="form-check-label" for="Check1">تذكرني</label>
+                    </div>
+                    <button type="submit" class="btn btn-buy w-100">تسجيل الدخول</button>
+                </form>
+                <div class="alert alert-secondary my-3 text-center">
+                    <a href="" class="text-white">نسيت كلمة المرور؟ انقر هنا</a>
+                </div>
+                <hr>
+                <div class="text-center mt-5 mb-3">
+                    <i class="fa-regular fa-user fa-5x"></i>
+                    <p>لا تملك حساب؟</p>
+                    <button class="btn btn-buy w-100">انشاء حساب جديد</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- START FOOTER -->
+    <footer>
+        <div class="container">
+            <div class="row row-cols-1 row-cols-md-2 row-cols-lg-4">
+                <div class="col f1 mb-3">
+                    <img class="w-50" src="images/logo/logomix.png" alt="logo">
+                    <p class="w-75">موقعنا متجر إلكتروني متكامل صُمم بعناية ليقدّم تجربة تسوّق احترافية، بواجهة جذّابة،وأداء سريع .</p>
+                    <ul class="navbar-nav">
+                        <li><i class="fa-solid fa-location-dot"></i>سوريا - دمشق</li>
+                        <li><i class="fa-solid fa-phone"></i>2211589</li>
+                        <li><i class="fa-solid fa-envelope"></i>info@OnlineShop.com</li>
+                    </ul>
+                </div>
+                <div class="col f2 mb-3">
+                    <h3>أهم الروابط</h3>
+                    <ul class="navbar-nav">
+                        <li><a href="">الرئيسية</a></li>
+                        <li><a href="">أحدث التصنيفات</a></li>
+                        <li><a href="">الأكثر مبيعاً</a></li>
+                        <li><a href="">منتجاتنا الجديدة</a></li>
+                        <li><a href="">العروض الاسبوعية</a></li>
+                    </ul>
+                </div>
+                <div class="col f3 mb-3">
+                    <h3>الأقسام</h3>
+                    <ul class="navbar-nav">
+                        <li><a href="">جوالات</a></li>
+                        <li><a href="">ملابس نسائية</a></li>
+                        <li><a href="">ملابس رجالية</a></li>
+                        <li><a href="">الاجهزة الالكترونية</a></li>
+                        <li><a href="">الاكسسوارات</a></li>
+                    </ul>
+                </div>
+                <div class="col f4 mb-3">
+                    <h3>النشرة البريدية</h3>
+                    <p>اشترك في نشرتنا البريدية لتصلك عروضنا الحصرية، تحديثات المنتجات، ونصائح مفيدة مباشرة إلى بريدك</p>
+                    <form>
+                        <input type="email" placeholder="الرجاء ادخال البريد" class="form-control mb-3">
+                        <button class="btn btn-dark w-100">اشتراك</button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="row row-cols-1 row-cols-md-2 mt-3">
+                <div class="col">
+                    <img src="images/payments.png" alt="payments" class="mt-2">
+                </div>
+                <div class="col d-flex justify-content-center justify-content-md-end">
+                    <p class="text-center mt-2">&copy; 2025 Online Shop جميع الحقوق محفوظة لمتجرنا</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- END FOOTER -->
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"
+        integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g=="
+        crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="https://unpkg.com/isotope-layout@3/dist/isotope.pkgd.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
+    <script src="js/bootstrap.js"></script>
+    <script src="js/script.js"></script>
+</body>
+
+</html>
